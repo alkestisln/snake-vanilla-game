@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Oyunu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-wrapper">
+            <h1>Snake Oyunu</h1>
+            <p class="instructions">Ok tuşları veya WASD ile kontrol et</p>
+            
+            <div class="game-board" id="gameBoard"></div>
+            
+            <div class="score-section">
+                <p class="score-label">Skor</p>
+                <p class="score-value" id="score">0</p>
+            </div>
+            
+            <div class="game-over-message" id="gameOverMessage">
+                <p class="game-over-title">Oyun Bitti!</p>
+                <p class="game-over-score">Son Skor: <span id="finalScore">0</span></p>
+            </div>
+            
+            <div class="controls">
+                <button class="btn btn-start" id="startBtn">Oyunu Başlat</button>
+                <button class="btn btn-pause" id="pauseBtn" style="display: none;">Duraklat</button>
+                <button class="btn btn-resume" id="resumeBtn" style="display: none;">Devam Et</button>
+                <button class="btn btn-restart" id="restartBtn" style="display: none;">Yeniden Başla</button>
+            </div>
+            
+            <div class="rules">
+                <p><span class="rules-title">Kurallar:</span> Kırmızı yemi topla ve uzun ol. Duvarlardan geçebilirsin. Kendine çarparsan oyun biter.</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="animation.js"></script>
+</body>
+</html>
